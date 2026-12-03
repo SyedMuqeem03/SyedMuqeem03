@@ -4,11 +4,10 @@
 
 ### Linux & DevOps Engineer
 
-Linux Administration • Automation • Containers • CI/CD • Kubernetes
+Linux Systems • Automation • Containers • CI/CD • Kubernetes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syedmuqeemahmed)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smuqeem03@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SyedMuqeem03)
 
 </div>
 
@@ -16,7 +15,7 @@ Linux Administration • Automation • Containers • CI/CD • Kubernetes
 
 ### 💫 About Me
 
-I build practical projects around Linux systems, infrastructure automation, containerized applications, CI/CD pipelines, and cloud-native technologies.
+I build Linux and cloud-native projects with a focus on automation, containers, and CI/CD.
 
 ---
 
@@ -52,24 +51,20 @@ I build practical projects around Linux systems, infrastructure automation, cont
 
 ### 🚀 Featured Projects
 
-| Project | Technologies | Highlights |
+| Project | Technologies | What it does |
 | :--- | :--- | :--- |
-| [**SentinelDeploy**](https://github.com/SyedMuqeem03/sentineldeploy) | Kubernetes, Docker, GitHub Actions, Gitleaks, Trivy, k3d | Automated testing, security scanning, Docker validation, health checks, metrics, and local Kubernetes deployment. |
-| [**OpenPulse**](https://github.com/SyedMuqeem03/OpenPulse) | Python, REST APIs, JSON, GitHub Actions, pytest, Ruff | Collects public security, DevOps-release, and service-status data and generates structured reports. |
+| [**SentinelDeploy**](https://github.com/SyedMuqeem03/sentineldeploy) | Kubernetes, Docker, GitHub Actions, Gitleaks, Trivy, k3d | Runs tests and security checks, validates the image, and deploys to local Kubernetes with health checks and metrics. |
+| [**OpenPulse**](https://github.com/SyedMuqeem03/OpenPulse) | Python, REST APIs, GitHub Actions, pytest, Ruff | Collects security advisories, DevOps releases, and service status into structured reports. |
 
-### SentinelDeploy CI
+### CI Status
 
-[![CI](https://github.com/SyedMuqeem03/sentineldeploy/actions/workflows/ci.yml/badge.svg)](https://github.com/SyedMuqeem03/sentineldeploy/actions/workflows/ci.yml)
-
-### OpenPulse CI
-
-[![CI](https://github.com/SyedMuqeem03/OpenPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SyedMuqeem03/OpenPulse/actions/workflows/ci.yml)
+| SentinelDeploy | OpenPulse |
+| :---: | :---: |
+| [![CI](https://github.com/SyedMuqeem03/sentineldeploy/actions/workflows/ci.yml/badge.svg)](https://github.com/SyedMuqeem03/sentineldeploy/actions/workflows/ci.yml) | [![CI](https://github.com/SyedMuqeem03/OpenPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/SyedMuqeem03/OpenPulse/actions/workflows/ci.yml) |
 
 ---
 
 ### 🤝 Open Source Contributions
-
-**3 merged PRs · 2 open PRs**
 
 #### ✅ Merged
 
@@ -82,11 +77,3 @@ I build practical projects around Linux systems, infrastructure automation, cont
 | Project | Pull requests | Contribution |
 | :--- | :--- | :--- |
 | [Kubernetes Minikube](https://github.com/kubernetes/minikube) | [#24091](https://github.com/kubernetes/minikube/pull/24091) · [#24124](https://github.com/kubernetes/minikube/pull/24124) | Added workload readiness waits to documentation and documented a Snap-installed Docker issue on Ubuntu 26.04+. |
-
----
-
-### 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syedmuqeemahmed)
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smuqeem03@gmail.com)
