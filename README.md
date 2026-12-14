@@ -66,14 +66,11 @@ I build Linux and cloud-native projects with a focus on automation, containers, 
 
 ### 🤝 Open Source Contributions
 
-#### ✅ Merged
+Commit totals count the commits in the PRs listed for each project.
 
-| Project | Pull requests | Contribution |
-| :--- | :--- | :--- |
-| [ServerOS Panel](https://github.com/serveroshq/panel) | [#99](https://github.com/serveroshq/panel/pull/99) · [#147](https://github.com/serveroshq/panel/pull/147) · [#95](https://github.com/serveroshq/panel/pull/95) | Reduced duplicate daemon update notices and contributed Hindi, German, and Spanish UI translations. |
-
-#### 🟡 Open
-
-| Project | Pull requests | Contribution |
-| :--- | :--- | :--- |
-| [Kubernetes Minikube](https://github.com/kubernetes/minikube) | [#24091](https://github.com/kubernetes/minikube/pull/24091) · [#24124](https://github.com/kubernetes/minikube/pull/24124) | Added workload readiness waits to documentation and documented a Snap-installed Docker issue on Ubuntu 26.04+. |
+| Project | Merged | Open | Commits |
+| :--- | :--- | :--- | ---: |
+| [ServerOS Panel](https://github.com/serveroshq/panel) | [#99](https://github.com/serveroshq/panel/pull/99) · [#147](https://github.com/serveroshq/panel/pull/147) · [#95](https://github.com/serveroshq/panel/pull/95) · [#196](https://github.com/serveroshq/panel/pull/196) | — | 13 |
+| [Kubernetes Minikube](https://github.com/kubernetes/minikube) | [#24124](https://github.com/kubernetes/minikube/pull/24124) | [#24091](https://github.com/kubernetes/minikube/pull/24091) | 2 |
+| [Canonical Multipass](https://github.com/canonical/multipass) | — | [#5708](https://github.com/canonical/multipass/pull/5708) | 6 |
+| [OpenTelemetry Arrow](https://github.com/open-telemetry/otel-arrow) | — | [#5089](https://github.com/open-telemetry/otel-arrow/pull/5089) | 3 |
