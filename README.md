@@ -64,13 +64,13 @@ I build Linux and cloud-native projects with a focus on automation, containers, 
 
 ---
 
-### 🤝 Open Source Contributions
+### 🌱 Open-Source Contributions
 
-Commit totals count the commits in the PRs listed for each project.
+**5 merged** and **4 open** pull requests across 4 open-source projects. Each count links to the matching GitHub PR list.
 
-| Project | Merged | Open | Commits |
-| :--- | :--- | :--- | ---: |
-| [ServerOS Panel](https://github.com/serveroshq/panel) | [#99](https://github.com/serveroshq/panel/pull/99) · [#147](https://github.com/serveroshq/panel/pull/147) · [#95](https://github.com/serveroshq/panel/pull/95) · [#196](https://github.com/serveroshq/panel/pull/196) | — | 13 |
-| [Kubernetes Minikube](https://github.com/kubernetes/minikube) | [#24124](https://github.com/kubernetes/minikube/pull/24124) | [#24091](https://github.com/kubernetes/minikube/pull/24091) | 2 |
-| [Canonical Multipass](https://github.com/canonical/multipass) | — | [#5708](https://github.com/canonical/multipass/pull/5708) | 6 |
-| [OpenTelemetry Arrow](https://github.com/open-telemetry/otel-arrow) | — | [#5089](https://github.com/open-telemetry/otel-arrow/pull/5089) | 3 |
+| Project | Stars | Merged | Open | Latest PRs |
+| :--- | :--- | ---: | ---: | :--- |
+| [**ServerOS Panel**](https://github.com/serveroshq/panel)<br>Server management dashboard | ![Stars](https://img.shields.io/github/stars/serveroshq/panel?style=flat-square) | [4](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | • [Translate serverless deploy status messages](https://github.com/serveroshq/panel/pull/254)<br>• [Translate newer UI and activity strings across locales](https://github.com/serveroshq/panel/pull/196)<br>• [Translate Docker Hub image strings in all locales](https://github.com/serveroshq/panel/pull/147)<br>[and 2 more](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20author%3ASyedMuqeem03) |
+| [**Kubernetes Minikube**](https://github.com/kubernetes/minikube)<br>Local Kubernetes clusters | ![Stars](https://img.shields.io/github/stars/kubernetes/minikube?style=flat-square) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | • [docs: Document snap Docker issue on Ubuntu 26.04](https://github.com/kubernetes/minikube/pull/24124)<br>• [docs: wait for workloads to finish rolling out](https://github.com/kubernetes/minikube/pull/24091) |
+| [**Canonical Multipass**](https://github.com/canonical/multipass)<br>Ubuntu virtual machines | ![Stars](https://img.shields.io/github/stars/canonical/multipass?style=flat-square) | [0](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | • [Fix Windows multipass exec hang after command completion](https://github.com/canonical/multipass/pull/5708) |
+| [**OpenTelemetry Arrow**](https://github.com/open-telemetry/otel-arrow)<br>Telemetry data processing | ![Stars](https://img.shields.io/github/stars/open-telemetry/otel-arrow?style=flat-square) | [0](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | • [perf(filelog): defer checkpoint frontier guard hashing](https://github.com/open-telemetry/otel-arrow/pull/5089) |
