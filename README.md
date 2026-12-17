@@ -76,3 +76,11 @@ Commit totals count GitHub-reported commits across all merged and open PRs for e
 | [**Kubernetes Minikube**](https://github.com/kubernetes/minikube)<br>Local Kubernetes clusters | ![Stars](https://img.shields.io/github/stars/kubernetes/minikube?style=flat-square) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 2 | • [docs: Document snap Docker issue on Ubuntu 26.04](https://github.com/kubernetes/minikube/pull/24124)<br>• [docs: wait for workloads to finish rolling out](https://github.com/kubernetes/minikube/pull/24091) |
 | [**Canonical Multipass**](https://github.com/canonical/multipass)<br>Ubuntu virtual machines | ![Stars](https://img.shields.io/github/stars/canonical/multipass?style=flat-square) | [1](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 6 | • [Fix Windows multipass exec hang after command completion](https://github.com/canonical/multipass/pull/5708) |
 | [**OpenTelemetry Arrow**](https://github.com/open-telemetry/otel-arrow)<br>Telemetry data processing | ![Stars](https://img.shields.io/github/stars/open-telemetry/otel-arrow?style=flat-square) | [0](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 4 | • [perf(filelog): defer checkpoint frontier guard hashing](https://github.com/open-telemetry/otel-arrow/pull/5089) |
+
+---
+
+### 📦 Other Public Contributions
+
+| Project | Merged PRs | Commits |
+| :--- | :--- | ---: |
+| [**Atomic-Sensei**](https://github.com/MIbrahim-Nasir/Atomic-Sensei) | [#2 · UI](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/2) · [#3 · Dashboard and profile page](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/3) | 3 |
