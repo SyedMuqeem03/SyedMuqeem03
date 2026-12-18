@@ -64,23 +64,14 @@ I build Linux and cloud-native projects with a focus on automation, containers, 
 
 ---
 
-### 🌱 Open-Source Contributions
+### 🌱 Open-Source & Public Contributions
 
-**7 merged** and **2 open** pull requests across 4 upstream projects I don't own. Each count links to the full list on GitHub.
-
-Commit totals count GitHub-reported commits across all merged and open PRs for each project.
+**10 merged** and **1 open** pull requests across the 5 repositories listed below. Counts link to each project's pull request list; commit totals count commits across the listed PRs. Atomic-Sensei is public but has no declared license.
 
 | Project | Stars | Merged | Open | Commits | Latest PRs |
-| :--- | :--- | ---: | ---: | ---: | :--- |
+| :--- | :---: | ---: | ---: | ---: | :--- |
+| [**OpenTelemetry Arrow**](https://github.com/open-telemetry/otel-arrow)<br>Telemetry data processing | ![Stars](https://img.shields.io/github/stars/open-telemetry/otel-arrow?style=flat-square) | [1](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 4 | • [perf(filelog): defer checkpoint frontier guard hashing](https://github.com/open-telemetry/otel-arrow/pull/5089) |
+| [**Canonical Multipass**](https://github.com/canonical/multipass)<br>Ubuntu virtual machines | ![Stars](https://img.shields.io/github/stars/canonical/multipass?style=flat-square) | [1](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 6 | • [Fix Windows multipass exec hang after command completion](https://github.com/canonical/multipass/pull/5708) |
 | [**ServerOS Panel**](https://github.com/serveroshq/panel)<br>Server management dashboard | ![Stars](https://img.shields.io/github/stars/serveroshq/panel?style=flat-square) | [5](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 16 | • [Translate serverless deploy status messages](https://github.com/serveroshq/panel/pull/254)<br>• [Translate newer UI and activity strings across locales](https://github.com/serveroshq/panel/pull/196)<br>• [Translate Docker Hub image strings in all locales](https://github.com/serveroshq/panel/pull/147)<br>[and 2 more](https://github.com/serveroshq/panel/pulls?q=is%3Apr%20author%3ASyedMuqeem03) |
 | [**Kubernetes Minikube**](https://github.com/kubernetes/minikube)<br>Local Kubernetes clusters | ![Stars](https://img.shields.io/github/stars/kubernetes/minikube?style=flat-square) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/kubernetes/minikube/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 2 | • [docs: Document snap Docker issue on Ubuntu 26.04](https://github.com/kubernetes/minikube/pull/24124)<br>• [docs: wait for workloads to finish rolling out](https://github.com/kubernetes/minikube/pull/24091) |
-| [**Canonical Multipass**](https://github.com/canonical/multipass)<br>Ubuntu virtual machines | ![Stars](https://img.shields.io/github/stars/canonical/multipass?style=flat-square) | [1](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/canonical/multipass/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 6 | • [Fix Windows multipass exec hang after command completion](https://github.com/canonical/multipass/pull/5708) |
-| [**OpenTelemetry Arrow**](https://github.com/open-telemetry/otel-arrow)<br>Telemetry data processing | ![Stars](https://img.shields.io/github/stars/open-telemetry/otel-arrow?style=flat-square) | [0](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [1](https://github.com/open-telemetry/otel-arrow/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 4 | • [perf(filelog): defer checkpoint frontier guard hashing](https://github.com/open-telemetry/otel-arrow/pull/5089) |
-
----
-
-### 📦 Other Public Contributions
-
-| Project | Merged PRs | Commits |
-| :--- | :--- | ---: |
-| [**Atomic-Sensei**](https://github.com/MIbrahim-Nasir/Atomic-Sensei) | [#2 · UI](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/2) · [#3 · Dashboard and profile page](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/3) | 3 |
+| [**Atomic-Sensei**](https://github.com/MIbrahim-Nasir/Atomic-Sensei)<br>Dashboard application | ![Stars](https://img.shields.io/github/stars/MIbrahim-Nasir/Atomic-Sensei?style=flat-square) | [2](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pulls?q=is%3Apr%20is%3Amerged%20author%3ASyedMuqeem03) | [0](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pulls?q=is%3Apr%20is%3Aopen%20author%3ASyedMuqeem03) | 3 | • [Done with Dashboard and profile page](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/3)<br>• [UI](https://github.com/MIbrahim-Nasir/Atomic-Sensei/pull/2) |
